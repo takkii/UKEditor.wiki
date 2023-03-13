@@ -4,15 +4,11 @@
 
 更新日 : 2023/03/13
 
-#### UKEditor内PowerShellで動作(漢字は文字化け、空白は無しなど制限あり)
+#### UKEditor内PowerShellで動作
+
+※ 漢字は文字化け、空白は無し、入力待ち不可など制限あり
 
 > gem install [zinbei](https://github.com/takkii/zinbei) [zinbeijett](https://github.com/takkii/zinbeijett)
-
-#### Tkツール(オフラインつぶやきで使用)
-
-※ ライセンス : [2-CLAUSE BSDL](https://github.com/ruby/tk/blob/master/LICENSE.txt)
-
-> gem install tk
 
 #### 完了
 - [x] PowerShellが動く ☑
