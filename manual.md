@@ -10,6 +10,8 @@
 
 #### Tkツール(オフラインつぶやきで使用)
 
+※ ライセンス : [2-CLAUSE BSDL](https://github.com/ruby/tk/blob/master/LICENSE.txt)
+
 > gem install tk
 
 #### 完了
