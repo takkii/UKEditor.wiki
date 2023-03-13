@@ -2,7 +2,15 @@
 
 ※ 再公開 2023/03/12
 
-更新日 : 2023/03/12
+更新日 : 2023/03/13
+
+#### 自作シェルなど導入例
+
+> gem install [zinbei](https://github.com/takkii/zinbei) [zinbeijett](https://github.com/takkii/zinbeijett)
+
+#### Tkツール(オフラインつぶやきで使用)
+
+> gem install tk
 
 #### 完了
 - [x] PowerShellが動く ☑
