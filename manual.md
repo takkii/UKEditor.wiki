@@ -4,7 +4,7 @@
 
 更新日 : 2023/03/13
 
-#### UKEditor内で動作(漢字は文字化け、空白は無しなど制限あり)
+#### UKEditor内PowerShellで動作(漢字は文字化け、空白は無しなど制限あり)
 
 > gem install [zinbei](https://github.com/takkii/zinbei) [zinbeijett](https://github.com/takkii/zinbeijett)
 
