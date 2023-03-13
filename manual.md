@@ -16,4 +16,6 @@
 - [ ] 機能実装
 - [ ] メンテナンス
 
+#### UKEditor、初期の動作
+
 ![UKEditor](https://github.com/takkii/UKEditor/blob/main/image/UKEditor_20221115-154722.gif)
