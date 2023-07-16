@@ -28,7 +28,9 @@ _更新日 : 2023/03/14_
 ・ 最新、GitHubからクローンしプロジェクト内でgit pullをしてください。
 ```
 
-> gem install [zinbei](https://github.com/takkii/zinbei) [zinbeijett](https://github.com/takkii/zinbeijett)
+> gem install [zinbeijett](https://github.com/takkii/zinbeijett)
+
+※ zinbeiはアクセス権をプライベートにしました。zinbei2を使ってください。
 
 #### 完了
 
