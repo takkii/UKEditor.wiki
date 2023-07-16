@@ -24,6 +24,8 @@ _更新日 : 2023/03/14_
 
 ・ 実行対象をコメント化もPowerShellが動くので可能。
 ・ 複雑な検索機能、zinbeijettなどで書き込めるので必要ない。
+
+・ 最新、GitHubからクローンしプロジェクト内でgit pullをしてください。
 ```
 
 > gem install [zinbei](https://github.com/takkii/zinbei) [zinbeijett](https://github.com/takkii/zinbeijett)
@@ -41,8 +43,8 @@ _更新日 : 2023/03/14_
 
 <s> PowerShellから実行できるワンランナーは実行可</s>
 
-#### 途中
-- [ ] 自前プログラムを組み込む
+#### 進捗状況
+- [x] 自前プログラムを組み込む
 - [ ] 機能実装
 
 #### ステータス
