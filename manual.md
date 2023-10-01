@@ -2,7 +2,7 @@
 
 ※ 再公開 2023/03/12
 
-_更新日 : 2023/07/16_
+_更新日 : 2023/10/01_
 
 #### PowerShellで動作
 
@@ -15,15 +15,8 @@ _更新日 : 2023/07/16_
 
 ・ 入力待ち不可 (端末上ではないため)
 
-# UKEditorの更新を使うには
-> cd UKEditorを保存する場所
-> git clone git@github.com:takkii/UKEditor.git
-> C:\Users\ユーザ名\UKEditor\UKEditor\bin\Release
- ∟ UKEditor.exeをタスクバー表示を押す。
-
-・ UKEditorの更新、実行すると更新があるか、あれば更新します。
- ∟ 基本的には、ターミナル上でgitを操作してください。
- ∟ 時と場合により、UKEditor.exeを削除後「git pull origin main」を実行する必要があります。
+# 現在のバージョン
+ ∟ 最新(文字列)とアセンブリのバージョンを比較するように変更しました。
 
 # 利点
 ・ PowerShellから、起動できるように環境変数にPATHをつなぐ。
