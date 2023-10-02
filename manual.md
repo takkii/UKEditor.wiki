@@ -28,7 +28,18 @@ _更新日 : 2023/10/01_
 ・ 実行対象をコメント化もPowerShellが動くので可能。
 ・ 複雑な検索機能、zinbeijettなどで書き込めるので必要ない。
 
-・ 最新、GitHubからクローンしプロジェクト内でgit pullをしてください。
+# UKEditorの環境構築
+
+git clone git@github.com:takkii/UKEditor.git
+
+# UKEditorの更新
+
+cd UKEditor
+git pull
+
+※ エディタ内で更新するとexeファイルが更新されません。
+
+UKEditor.exeを削除して、git pullを実行してください。
 ```
 
 > gem install [zinbeijett](https://github.com/takkii/zinbeijett)
