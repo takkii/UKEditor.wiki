@@ -43,9 +43,9 @@ git pull
 ※ UKEditor.exeを削除して、git pullを実行してください。
 ```
 
-> gem install [zinbeijett](https://github.com/takkii/zinbeijett)
+> 自前のプログラムは非公開プロジェクトを含むようにしました。
 
-※ zinbeiはアクセス権をプライベートにしました。zinbei2を使ってください。
+無償で提供することに限界があったためです。
 
 #### 完了
 
