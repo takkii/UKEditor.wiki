@@ -35,11 +35,12 @@ git clone git@github.com:takkii/UKEditor.git
 # UKEditorの更新
 
 cd UKEditor
+
 git pull
 
 ※ エディタ内で更新するとexeファイルが更新されません。
 
-UKEditor.exeを削除して、git pullを実行してください。
+※ UKEditor.exeを削除して、git pullを実行してください。
 ```
 
 > gem install [zinbeijett](https://github.com/takkii/zinbeijett)
